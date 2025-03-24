@@ -15,7 +15,6 @@ Willkommen zur umfassenden Dokumentation für **stamp** – ein leichtgewichtige
 - [Configuration / Konfiguration](#configuration--konfiguration)
 - [Advanced Features / Erweiterte Funktionen](#advanced-features--erweiterte-funktionen)
 - [FAQ / Häufig gestellte Fragen](#faq--häufig-gestellte-fragen)
-- [Contributing / Mitwirken](#contributing--mitwirken)
 
 ---
 
