@@ -8,7 +8,6 @@ Willkommen zur umfassenden Dokumentation für **stamp** – ein leichtgewichtige
 ## Table of Contents / Inhaltsverzeichnis
 
 - [Introduction / Einführung](#introduction--einführung)
-- [Installation / Installation](#installation--installation)
 - [Usage / Anwendung](#usage--anwendung)
   - [Command-line Options / CLI-Optionen](#command-line-options--cli-optionen)
   - [Examples / Beispiele](#examples--beispiele)
@@ -29,19 +28,11 @@ stamp ist ein leichtgewichtiges CLI-Tool, das in Go geschrieben wurde und es erm
 
 ---
 
-## Installation / Installation
 
-**English:**  
-Clone the repository and build stamp:
-```bash
-git clone https://github.com/Reliable/stamp.git
-cd stamp
-go mod tidy
-go build -o stamp main.go
+## Usage / Anwendung
+### Command-line Options / CLI-Optionen
 
-Usage / Anwendung
-Command-line Options / CLI-Optionen
-English:
+**English:**
 
 --env: Path to your .env file.
 
@@ -61,7 +52,7 @@ English:
 
 --self-test: Run a self-test to validate your configuration.
 
-Deutsch:
+**Deutsch:**
 
 --env: Pfad zur .env-Datei.
 
@@ -81,29 +72,25 @@ Deutsch:
 
 --self-test: Führt einen Selbsttest aus, um die Konfiguration zu validieren.
 
-Examples / Beispiele
-English Examples:
+## Examples / Beispiele
+**English Examples:**
 
-Render a single template:
+**Render a single template:**
 
-bash
-Kopieren
-./stamp --render --in template.st --out config.yaml --env .env --yaml context.yml
-Batch process templates:
+./stamp --render --in template.st --out final.yaml --env context.env --yaml context.yml
 
-bash
-Kopieren
-./stamp --render --in-dir templates/ --out-dir output/ --env .env --yaml context.yml
-Dry-run mode:
+**Batch process templates:**
 
-bash
-Kopieren
-./stamp --render --in template.st --dry-run --env .env --yaml context.yml
-Run self-test:
+./stamp --render --in-dir templates/ --out-dir output/ --env context.env --yaml context.yml
 
-bash
-Kopieren
-./stamp --self-test --in-dir templates/ --out-dir output/ --env .env --yaml context.yml
+**Dry-run mode:**
+
+./stamp --render --in template.st --dry-run --env context.env --yaml context.yml
+
+**Run self-test:**
+
+./stamp --self-test --in-dir templates/ --out-dir output/ --env context.env --yaml context.yml
+
 Deutsche Beispiele:
 
 Einzelnes Template rendern:
